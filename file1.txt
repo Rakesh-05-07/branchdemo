@@ -1,2 +1,5 @@
 this file1 is created main branch of git hub
 this file is modified by main in local branch
+
+this file is modified by branch2 at local repo... made  changes
+solved conflict
